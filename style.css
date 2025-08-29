@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    text-align: center;
+}
+
+#mood-ring {
+    position: relative;
+    height: 400px;
+    width: 400px;
+    margin: 20px auto;
+    background-color: whitesmoke;
+    border-radius: 50%;
+    border: 20px solid #ccc;
+}
+
+h1 {
+    cursor: default;
+}
+
+#mood-stone {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    background-color: #3498db;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    border: 25px solid #ccc;
+    transition: background-color 1.5s ease-out;
+}
